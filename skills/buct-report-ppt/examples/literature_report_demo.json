@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "report_mode": "literature",
+    "title": "单原子-团簇协同位点催化 CO2 选择性加氢研究",
+    "author": "张三",
+    "date": "2026年12月",
+    "show_slide_numbers": true,
+    "number_format": "{num:02d}"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "课题组文献汇报 · 2026秋季",
+      "title": "单原子-团簇协同位点催化 CO2 选择性加氢",
+      "subtitle": "Synergistic Single-Atom and Nanocluster Sites for Selective CO2 Hydrogenation",
+      "meta_items": [
+        { "label": "汇 报 人", "value": "张三（北京化工大学 · 化学工程学院）" },
+        { "label": "文献来源", "value": "Journal of the American Chemical Society, 2026 (示例)" },
+        { "label": "汇报日期", "value": "2026年12月" }
+      ]
+    },
+    {
+      "type": "paper_overview",
+      "section_tag": "背景与方案",
+      "title": "研究背景、科学问题与整体方案 (Scheme)",
+      "header_image_path": "",
+      "scheme_image_path": "",
+      "scheme_caption": "Scheme 1：Fe1/团簇界面构筑与 CO2 协同加氢策略",
+      "background_title": "研究背景",
+      "background_points": [
+        "**研究意义**：CO2 催化加氢制高值化学品是碳中和关键路径",
+        "**颗粒局限**：纳米颗粒易过度断键，副产物 CH4 选择性偏高",
+        "**单原子短板**：孤立 Fe-N4 位点 H2 解离弱，低温活性受限"
+      ],
+      "questions_title": "核心科学问题",
+      "questions": [
+        { "num": "Q1", "question": "如何构筑 Fe1-N4 与团簇邻近界面，兼顾 CO2 活化与 H2 解离？" },
+        { "num": "Q2", "question": "界面电子转移如何调控 *HCOO 吸附并抑制 CH4 副反应？" }
+      ]
+    },
+    {
+      "type": "figure_full",
+      "section_tag": "Fig. 1",
+      "title": "Fig. 1：催化剂原子级结构与 Fe-N4 配位表征",
+      "image_path": "",
+      "image_caption": "Fig. 1：AC-HAADF-STEM 形貌（a–b）、XRD/Raman（c）与 EXAFS 配位表征（d–f）",
+      "layout": "left",
+      "panel_title": "实验 → 结论",
+      "findings": [
+        { "tag": "Fig. 1a-b", "experiment": "AC-HAADF-STEM 表征", "conclusion": "Fe1 单原子与 1.6 nm 团簇均匀共存，无颗粒团聚" },
+        { "tag": "Fig. 1c", "experiment": "XRD 与 Raman 测试", "conclusion": "g-C3N4 载体晶型完整，无 Fe3O4 氧化物杂相" },
+        { "tag": "Fig. 1d-f", "experiment": "XANES & EXAFS 拟合", "conclusion": "确认 Fe-N4 与 Fe-Fe 双配位及界面电子转移" }
+      ]
+    },
+    {
+      "type": "figure_full",
+      "section_tag": "Fig. 2",
+      "title": "Fig. 2：CO2 加氢催化性能与 100 h 稳定性评价",
+      "image_path": "",
+      "image_caption": "Fig. 2：CO2 变温加氢活性与选择性（a–b）、对照 TOF（c）及 100 h 稳定性（d）",
+      "layout": "top",
+      "findings": [
+        { "tag": "Fig. 2a-b", "experiment": "变温活性与选择性测试", "conclusion": "220 °C 转化率 38.5%，选择性 94.2%，CH4 < 2%" },
+        { "tag": "Fig. 2c", "experiment": "单原子/团簇对照样对比", "conclusion": "协同样 TOF 达纯 Fe-N4 4.6 倍，证实双位点协同" },
+        { "tag": "Fig. 2d", "experiment": "100 h 连续稳定性测试", "conclusion": "活性保持率 96.8%，反应后结构无明显烧结" }
+      ]
+    },
+    {
+      "type": "summary",
+      "section_tag": "总结启发",
+      "title": "全文结论与对本课题的启发",
+      "conclusions_title": "论文核心结论",
+      "conclusions": [
+        "**结构构筑**：成功制备 Fe1-N4 / 团簇邻近界面，兼顾活性与选择性",
+        "**性能验证**：220 °C 选择性 94.2%，100 h 稳定运行无失活",
+        "**机理明确**：团簇解离 H2、Fe-N4 活化 CO2，经 *HCOO 路径转化"
+      ],
+      "next_steps_title": "对本课题的借鉴",
+      "next_steps": [
+        "**表征设计**：引入原位 DRIFTS + H2-D2 交换区分双位点功能",
+        "**构效调控**：调控金属负载量优化单原子/团簇比例与产物分布"
+      ]
+    },
+    {
+      "type": "ending",
+      "title": "感 谢 聆 听  ·  敬 请 指 正",
+      "subtitle": "Thank You for Your Attention  |  Q & A",
+      "contact_lines": [
+        "汇报人：张三   |   北京化工大学 · 化学工程学院",
+        "课题组文献汇报   |   2026年12月"
+      ]
+    }
+  ]
+}
